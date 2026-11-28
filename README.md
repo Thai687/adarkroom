@@ -4,7 +4,7 @@ A Dark Room
 
 a minimalist text adventure game for your browser
 
-[Click to play](http://adarkroom.doublespeakgames.com)
+[Click to play]( https://thai687.github.io/adarkroom/)
 
 <table>
 <tr><th colspan=4>Available Languages</tr>
